@@ -100,7 +100,7 @@ containers:
     # publicly pullable doesn't affect verifiability" — but pulling a private
     # one needs registry credentials, and this org does not have that
     # entitlement yet (§Decisions that are not mine to make).
-    image: ghcr.io/kaifaust/peachy-assistant:v0.1.26@sha256:cc99f66689b36fbc026cf65bf51c59e278df1e478bfe7bb30ed6352102f7a94a
+    image: ghcr.io/kaifaust/peachy-assistant:v0.1.27@sha256:e343284e766f37f09cd29c940d1ab7932df808c8ff1b4c096139d9c759c32c70
     networks: [egress]
     env:
       # server/db.ts productionSignal() keys off RENDER; outside Render it is
